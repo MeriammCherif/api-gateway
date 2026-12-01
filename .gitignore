@@ -1,0 +1,10 @@
+﻿target/
+.idea/
+node_modules/
+*.iml
+dist/
+.env
+__pycache__/
+.venv/
+venv/
+HELP.md
